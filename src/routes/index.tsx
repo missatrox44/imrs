@@ -10,7 +10,7 @@ export const Route = createFileRoute('/')({
       {
         name: 'description',
         content:
-          'Explore species, recent iNaturalist observations, and weather data from the Indio Mountains Research Station — a 40,000-acre desert research preserve in West Texas.',
+          'Explore species and recent iNaturalist observations from the Indio Mountains Research Station, a 40,000-acre desert research preserve in West Texas.',
       },
     ],
     links: [{ rel: 'canonical', href: SITE_URL + '/' }],

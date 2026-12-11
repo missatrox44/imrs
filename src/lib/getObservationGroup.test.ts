@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { getObservationGroup } from './getObservationGroup'
 import { GROUP_TO_TAXON_ID } from '@/types/taxon'
+import { getObservationGroup } from './getObservationGroup'
 
 describe('getObservationGroup', () => {
   it('prefers arachnid over the invertebrates subkingdom', () => {

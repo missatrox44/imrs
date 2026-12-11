@@ -2,12 +2,12 @@
 import { useId, useState } from 'react'
 import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { ChevronUp, ExternalLink } from 'lucide-react'
-import type { Publication } from '@/data/publications'
 import {
   getPublicationsForSpecies,
   publicationTypeLabel,
 } from '@/lib/publications'
 import { cn } from '@/lib/utils'
+import type { Publication } from '@/data/publications'
 
 const CARD_CLASS =
   'flex items-start justify-between gap-4 rounded-lg bg-brand-light px-4 py-4 text-brand-ink sm:px-6 sm:py-5 lg:px-8 lg:py-6'

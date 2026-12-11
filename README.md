@@ -10,14 +10,13 @@ While authoritative, this format made it difficult for students, researchers, an
 
 ## The Solution
 
-The **IMRS Biodiversity Explorer** turns that handbook into a living, interactive website. Anyone such as a student, a researcher, or a curious visitor, can search the station's plants and animals, see where recent sightings have been reported, check how each species is doing conservation-wise, and explore five years of on-site weather. It's the field guide and the data prospective researchers and visitors alike can use to prepare for their trip.
+The **IMRS Biodiversity Explorer** turns that handbook into a living, interactive website. Anyone such as a student, a researcher, or a curious visitor, can search the station's plants and animals, see where recent sightings have been reported, and check how each species is doing conservation-wise. It's the field guide and the data prospective researchers and visitors alike can use to prepare for their trip.
 
 ## Features
 
 - **Species Catalog** — search and filter every species ever recorded at the station, in a visual grid or a detailed table.
 - **Conservation Status** — at-a-glance badges show how each species is doing, drawn from NatureServe, the IUCN Red List, and the Texas SGCN (Species of Greatest Conservation Need) list.
 - **Recent Observations** — Real-time integration with the **iNaturalist API** to display the latest confirmed sightings at IMRS
-- **Climate & Weather** — five years (2020–2024) of the station's weather, charted and filterable by year and season.
 - **Gazetteer** — an interactive map of the named places across the station.
 
 ## Technology Stack
@@ -28,8 +27,8 @@ The **IMRS Biodiversity Explorer** turns that handbook into a living, interactiv
 - **Database**: [Turso](https://turso.tech/) (cloud SQLite) via `@libsql/client`
 - **External API**: [iNaturalist](https://www.inaturalist.org/)
 
-Also uses Recharts (weather charts), Framer Motion (animation), Zod (validation),
-and Vercel Analytics / Speed Insights.
+Also uses Framer Motion (animation), Zod (validation), and Vercel Analytics /
+Speed Insights.
 
 ## Roadmap
 
@@ -42,7 +41,7 @@ and Vercel Analytics / Speed Insights.
 
 ### Prerequisites
 
-- Node.js (v24, see `.nvmrc`)
+- Node.js (v26, see `.nvmrc`)
 - pnpm (the repo pins a version via the `packageManager` field)
 - SQLite3 (for local database management)
 

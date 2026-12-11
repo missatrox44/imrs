@@ -24,7 +24,7 @@ const arrowClass =
   'flex size-8 cursor-pointer items-center justify-center rounded-full border border-brand-ink text-brand-ink transition-colors hover:bg-brand-sand'
 
 // Full-bleed sand band; -my-20 slides it
-// under the torn edges of the stats and weather sections so sand shows through.
+// under the torn edge of the stats section and the footer's rounded top so sand shows through.
 export const IMRS_GazetteerRolodex = () => {
   const [activeIndex, setActiveIndex] = useState(0)
   const shouldReduceMotion = useReducedMotion()

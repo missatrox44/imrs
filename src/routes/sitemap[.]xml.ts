@@ -8,7 +8,6 @@ const STATIC_ROUTES = [
   '/species',
   '/observations',
   '/gazetteer',
-  '/weather',
 ]
 
 export const Route = createFileRoute('/sitemap.xml')({

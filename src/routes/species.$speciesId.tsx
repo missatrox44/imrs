@@ -1,5 +1,4 @@
 import { createFileRoute, notFound, redirect } from '@tanstack/react-router'
-import type { DisplayObservation } from '@/types/observation'
 
 import { Loader } from '@/components/Loader'
 import { IMRS_SpeciesDetails } from '@/components/IMRS_SpeciesDetails'
@@ -8,6 +7,7 @@ import { fetchObservations, taxonQueryName } from '@/lib/inat'
 import { PLACE_ID, SITE_URL } from '@/data/constants'
 import { getPhotoUrl } from '@/lib/getPhotoUrl'
 import { parseSpeciesId, speciesPath } from '@/lib/speciesSlug'
+import type { DisplayObservation } from '@/types/observation'
 
 export const Route = createFileRoute('/species/$speciesId')({
   loader: async ({ params }) => {

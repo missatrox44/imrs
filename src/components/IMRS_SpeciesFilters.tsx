@@ -2,16 +2,16 @@
 // inline in a desktop aside and inside a mobile drawer; the page owns the
 // landmark and open/close state.
 import { PanelLeftClose } from 'lucide-react'
-import type { Category } from '@/types/category'
+import { ALL_CATEGORIES, TAXONOMIC_RANKS } from '@/data/constants'
+import { CATEGORY_LABELS, categoryPillStyle } from '@/lib/categoryPill'
+import { getCategoryIcon } from '@/lib/getCategoryIcon'
+import { IMRS_TaxonRankGroup } from '@/components/IMRS_TaxonRankGroup'
 import type {
   RankOption,
   TaxonRankKey,
   TaxonSelection,
 } from '@/types/speciesIndex'
-import { ALL_CATEGORIES, TAXONOMIC_RANKS } from '@/data/constants'
-import { CATEGORY_LABELS, categoryPillStyle } from '@/lib/categoryPill'
-import { getCategoryIcon } from '@/lib/getCategoryIcon'
-import { IMRS_TaxonRankGroup } from '@/components/IMRS_TaxonRankGroup'
+import type { Category } from '@/types/category'
 
 const PLURAL_LABELS: Record<TaxonRankKey, string> = {
   kingdom: 'Kingdoms',

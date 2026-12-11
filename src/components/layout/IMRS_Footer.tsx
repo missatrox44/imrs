@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router'
+import { externalLinks } from '@/data/constants'
 import { imrsNavItems } from './IMRS_Header'
 import type { ReactNode } from 'react'
-import { externalLinks } from '@/data/constants'
 
 // footer-texture.webp is downscaled to 1440px wide from an 11.8 MB source.
 const socialLinks = [

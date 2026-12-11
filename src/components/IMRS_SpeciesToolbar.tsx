@@ -3,7 +3,6 @@
 // styling so both pages match.
 import { LayoutGrid, Rows3, SlidersHorizontal } from 'lucide-react'
 
-import type { SortDirection, SpeciesView } from '@/types/speciesIndex'
 import { IMRS_SearchInput } from '@/components/IMRS_SearchInput'
 import {
   Select,
@@ -17,6 +16,7 @@ import {
   ITEM_CLASS,
   TRIGGER_CLASS,
 } from '@/components/IMRS_ObservationsFilters'
+import type { SortDirection, SpeciesView } from '@/types/speciesIndex'
 
 type Props = {
   searchTerm: string

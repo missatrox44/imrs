@@ -1,7 +1,7 @@
 import { createServerFn } from '@tanstack/react-start'
-import type { Species } from '@/types/species'
 import { getTurso } from '@/server/turso'
 import { rowToSpecies } from '@/server/speciesMapper'
+import type { Species } from '@/types/species'
 
 export const fetchAllSpecies = createServerFn({ method: 'GET' }).handler(
   async (): Promise<Array<Species>> => {

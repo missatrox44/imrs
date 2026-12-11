@@ -4,8 +4,6 @@ import { useDebouncedValue } from '@tanstack/react-pacer'
 import { useInView } from 'react-intersection-observer'
 import { useReducedMotion } from 'framer-motion'
 import { Layers, Maximize2, Minimize2 } from 'lucide-react'
-import type { ComponentType } from 'react'
-import type { GazetteerMapProps } from '@/components/GazetteerMap'
 import { useMediaQuery } from '@/lib/useMediaQuery'
 import { GAZETTEER_ENTRIES } from '@/data/gazetteer'
 import { IMRS_BackToTop } from '@/components/IMRS_BackToTop'
@@ -18,6 +16,8 @@ import {
   SHEET_MID,
   SHEET_PEEK,
 } from '@/components/IMRS_GazetteerMobileSheet'
+import type { GazetteerMapProps } from '@/components/GazetteerMap'
+import type { ComponentType } from 'react'
 
 const BULLET_CLASS =
   'flex items-center gap-[10px] before:size-2 before:shrink-0 before:rounded-full before:bg-brand-green-light'
