@@ -1,4 +1,3 @@
-import React from 'react'
 import {
   HeadContent,
   Scripts,
@@ -11,6 +10,7 @@ import { SpeedInsights } from '@vercel/speed-insights/react'
 import { LazyMotion, domAnimation } from 'framer-motion'
 
 import appCss from '../styles.css?url'
+import type React from 'react'
 import type { QueryClient } from '@tanstack/react-query'
 import Header from '@/components/layout/IMRS_Header'
 import { IMRS_Footer as Footer } from '@/components/layout/IMRS_Footer'
