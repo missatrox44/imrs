@@ -1,8 +1,8 @@
 import { createFileRoute } from '@tanstack/react-router'
-import type { Species } from '@/types/species'
 import { getTurso } from '@/server/turso'
 import { rowToSpecies } from '@/server/speciesMapper'
 import { CACHE_HEADERS } from '@/data/constants'
+import type { Species } from '@/types/species'
 
 export const Route = createFileRoute('/api/species')({
   server: {

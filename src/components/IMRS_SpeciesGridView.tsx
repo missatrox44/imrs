@@ -4,12 +4,12 @@ import { m, useReducedMotion } from 'framer-motion'
 import { useDebouncer } from '@tanstack/react-pacer'
 import { useWindowVirtualizer } from '@tanstack/react-virtual'
 import { ArrowRight, ChevronRight } from 'lucide-react'
-import type { Species } from '@/types/species'
 import { SOURCE_LABELS, getMostAtRiskRank } from '@/lib/conservation'
 import { speciesPath } from '@/lib/speciesSlug'
 import { capitalize } from '@/components/speciesFilter'
 import { useSpeciesHoverImage } from '@/lib/useSpeciesHoverImage'
 import { IMRS_ScientificName } from '@/components/IMRS_ScientificName'
+import type { Species } from '@/types/species'
 
 const HOVER_INTENT_MS = 150
 

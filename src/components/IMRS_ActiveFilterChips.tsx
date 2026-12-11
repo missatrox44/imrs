@@ -1,9 +1,9 @@
 // Row of active-filter chips above the species results.
 import { X } from 'lucide-react'
-import type { Category } from '@/types/category'
-import type { TaxonRankKey, TaxonSelection } from '@/types/speciesIndex'
 import { CATEGORY_LABELS, categoryPillStyle } from '@/lib/categoryPill'
 import { getLineage } from '@/components/speciesFilter'
+import type { Category } from '@/types/category'
+import type { TaxonRankKey, TaxonSelection } from '@/types/speciesIndex'
 
 const CHIP_CLASS =
   'inline-flex items-center gap-2 rounded-full px-2.5 font-brand-mono text-xs leading-6 focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:outline-none'

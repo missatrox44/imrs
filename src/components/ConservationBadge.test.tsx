@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { render, screen } from '@testing-library/react'
+import { normalizeRank } from '@/lib/conservation'
 import { ConservationBadge } from './ConservationBadge'
 import type { ConservationRank } from '@/lib/conservation'
-import { normalizeRank } from '@/lib/conservation'
 
 const rank = (
   source: Parameters<typeof normalizeRank>[0],

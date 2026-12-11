@@ -14,12 +14,12 @@ import {
   Turtle,
 } from 'lucide-react'
 import { Link, useLocation, useRouter } from '@tanstack/react-router'
-import type { LucideIcon } from 'lucide-react'
-import type { Species } from '@/types/species'
-import type { DisplayObservation } from '@/types/observation'
 import { getPhotoUrl } from '@/lib/getPhotoUrl'
 import { cn } from '@/lib/utils'
 import { IMRS_ScientificName } from '@/components/IMRS_ScientificName'
+import type { LucideIcon } from 'lucide-react'
+import type { Species } from '@/types/species'
+import type { DisplayObservation } from '@/types/observation'
 
 // Static so Tailwind v4 emits the full class strings (see IMRS_ObservationsFeed's GROUP_BAR_CLASS).
 const CATEGORY_BAR_CLASS: Record<string, string> = {

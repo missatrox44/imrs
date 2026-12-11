@@ -4,10 +4,10 @@
 import { useId, useState } from 'react'
 import { m, useReducedMotion } from 'framer-motion'
 import { ChevronUp } from 'lucide-react'
-import type { Species } from '@/types/species'
-import type { ConservationRank, ConservationSource } from '@/lib/conservation'
 import { SOURCE_LABELS, getConservationRanks } from '@/lib/conservation'
 import { ConservationBadge } from '@/components/ConservationBadge'
+import type { Species } from '@/types/species'
+import type { ConservationRank, ConservationSource } from '@/lib/conservation'
 
 const SOURCE_ORDER: Array<ConservationSource> = [
   'iucn',

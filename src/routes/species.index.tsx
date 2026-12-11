@@ -1,10 +1,10 @@
 import { createFileRoute, stripSearchParams } from '@tanstack/react-router'
-import type { SearchSchemaInput } from '@tanstack/react-router'
-import type { SpeciesSearch, TaxonSelection } from '@/types/speciesIndex'
 import { IMRS_SpeciesIndex as SpeciesIndex } from '@/components/IMRS_SpeciesIndex'
 import { Loader } from '@/components/Loader'
 import { fetchAllSpecies } from '@/server/speciesService'
 import { SITE_URL, TAXONOMIC_RANKS } from '@/data/constants'
+import type { SpeciesSearch, TaxonSelection } from '@/types/speciesIndex'
+import type { SearchSchemaInput } from '@tanstack/react-router'
 
 const SEARCH_DEFAULTS = { category: 'all', view: 'grid', sort: 'asc' } as const
 

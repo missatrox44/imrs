@@ -9,12 +9,12 @@ import {
   useMap,
 } from 'react-leaflet'
 import L from 'leaflet'
-import type { GazetteerEntry } from '@/types/gazetteer'
 import { formatCoordinates } from '@/lib/formatCoordinates'
 import { formatElevation } from '@/lib/formatElevation'
 import boundaryData from '@/data/imrs-boundary.geojson'
 import riverData from '@/data/rio-grande.geojson'
 import roadData from '@/data/imrs-roads.geojson'
+import type { GazetteerEntry } from '@/types/gazetteer'
 
 const defaultIcon = L.divIcon({
   className: '',

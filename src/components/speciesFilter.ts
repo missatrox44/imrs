@@ -1,3 +1,4 @@
+import { TAXONOMIC_RANKS } from '@/data/constants'
 import type { Category } from '@/types/category'
 import type { Species } from '@/types/species'
 import type {
@@ -5,7 +6,6 @@ import type {
   TaxonRankKey,
   TaxonSelection,
 } from '@/types/speciesIndex'
-import { TAXONOMIC_RANKS } from '@/data/constants'
 
 export function applyTaxonomicFilters(
   items: Array<Species>,

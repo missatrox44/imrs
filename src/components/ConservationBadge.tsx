@@ -1,7 +1,7 @@
-import type { ConservationRank, ConservationTier } from '@/lib/conservation'
 import { Badge } from '@/components/ui/badge'
 import { cn } from '@/lib/utils'
 import { SOURCE_LABELS } from '@/lib/conservation'
+import type { ConservationRank, ConservationTier } from '@/lib/conservation'
 
 // Fixed, theme-independent fills — dark mode is not wired in this project, so
 // these are chosen to meet WCAG 2.1 AA contrast against their own background.

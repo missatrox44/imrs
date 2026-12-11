@@ -1,7 +1,7 @@
 import { Link, useRouterState } from '@tanstack/react-router'
-import { IMRS_MobileNav } from './IMRS_MobileNav'
 import { navItems } from '@/data/constants'
 import { useScrollDirection } from '@/hooks/useScrollDirection'
+import { IMRS_MobileNav } from './IMRS_MobileNav'
 
 // Four destinations only; Home is the logo.
 export const imrsNavItems = navItems.filter((item) => item.to !== '/')

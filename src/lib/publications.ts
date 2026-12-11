@@ -1,5 +1,5 @@
-import type { Publication } from '@/data/publications'
 import { publications } from '@/data/publications'
+import type { Publication } from '@/data/publications'
 
 /** Publications for a species id, newest first. */
 export function getPublicationsForSpecies(

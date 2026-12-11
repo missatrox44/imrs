@@ -1,6 +1,5 @@
 import { z } from 'zod'
 import { infiniteQueryOptions } from '@tanstack/react-query'
-import type { TaxonGroup } from '@/types/taxon'
 import {
   GC_TIME,
   ORDER,
@@ -10,6 +9,7 @@ import {
   STALE_TIME,
 } from '@/data/constants'
 import { GROUP_TO_TAXON_ID } from '@/types/taxon'
+import type { TaxonGroup } from '@/types/taxon'
 
 // Zod v4's JIT compiles schemas with `new Function`, which our CSP
 // (script-src without 'unsafe-eval') blocks in the browser.

@@ -1,10 +1,10 @@
 // The selected card gets a 4px green border and its siblings drop to 50%
 // opacity.
 import { memo } from 'react'
-import type { GazetteerEntry } from '@/types/gazetteer'
 import { formatCoordinates } from '@/lib/formatCoordinates'
 import { formatElevation } from '@/lib/formatElevation'
 import { cn } from '@/lib/utils'
+import type { GazetteerEntry } from '@/types/gazetteer'
 
 interface Props {
   entries: Array<GazetteerEntry>

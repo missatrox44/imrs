@@ -8,13 +8,6 @@ import { useInView } from 'react-intersection-observer'
 import { useReducedMotion } from 'framer-motion'
 import { PanelLeftOpen } from 'lucide-react'
 import { Drawer as Vaul } from 'vaul'
-import type { Species } from '@/types/species'
-import type { Category } from '@/types/category'
-import type {
-  SpeciesSearch,
-  TaxonRankKey,
-  TaxonSelection,
-} from '@/types/speciesIndex'
 import { TAXONOMIC_RANKS } from '@/data/constants'
 import {
   applySearchTerm,
@@ -32,6 +25,13 @@ import { IMRS_SpeciesGridView } from '@/components/IMRS_SpeciesGridView'
 import { IMRS_SpeciesTableView } from '@/components/IMRS_SpeciesTableView'
 import { IMRS_BackToTop } from '@/components/IMRS_BackToTop'
 import { Route } from '@/routes/species.index'
+import type {
+  SpeciesSearch,
+  TaxonRankKey,
+  TaxonSelection,
+} from '@/types/speciesIndex'
+import type { Category } from '@/types/category'
+import type { Species } from '@/types/species'
 
 function pickSelection(search: SpeciesSearch): TaxonSelection {
   const selection: TaxonSelection = {}

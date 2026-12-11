@@ -7,7 +7,6 @@ import { useInView } from 'react-intersection-observer'
 import { useThrottledCallback } from '@tanstack/react-pacer'
 import { useReducedMotion } from 'framer-motion'
 
-import type { TaxonGroup } from '@/types/taxon'
 import EmptyState from '@/components/EmptyState'
 import { IMRS_BackToTop } from '@/components/IMRS_BackToTop'
 import { IMRS_ObservationsFilters } from '@/components/IMRS_ObservationsFilters'
@@ -20,6 +19,7 @@ import { observationsQuery } from '@/lib/inat'
 import { cn } from '@/lib/utils'
 import { SKELETON_COUNT } from '@/data/constants'
 import { IMRS_ScientificName } from '@/components/IMRS_ScientificName'
+import type { TaxonGroup } from '@/types/taxon'
 
 // iNaturalist rank_level: genus is 20; genus and below are italic.
 const GENUS_RANK_LEVEL = 20

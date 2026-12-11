@@ -11,10 +11,10 @@ import {
 } from 'lucide-react'
 import { useReducedMotion } from 'framer-motion'
 
-import type { DisplayObservation } from '@/types/observation'
 import { formatDate } from '@/lib/formatDate'
 import { getPhotoUrl } from '@/lib/getPhotoUrl'
 import { cn } from '@/lib/utils'
+import type { DisplayObservation } from '@/types/observation'
 
 const CARD_CLASS =
   'group relative flex w-[85vw] shrink-0 snap-start flex-col gap-6 rounded-lg bg-brand-light p-6 text-brand-ink transition-shadow duration-300 hover:shadow-[0_4px_22px_rgba(0,0,0,0.14)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green-light focus-visible:ring-offset-2 focus-visible:ring-offset-brand-green-dark md:w-[320px] xl:w-[380px]'

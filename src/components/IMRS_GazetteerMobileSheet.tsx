@@ -3,10 +3,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Drawer as Vaul } from 'vaul'
 import { useReducedMotion } from 'framer-motion'
-import type { GazetteerEntry } from '@/types/gazetteer'
 import { IMRS_BackToTop } from '@/components/IMRS_BackToTop'
 import { IMRS_SearchInput } from '@/components/IMRS_SearchInput'
 import { IMRS_GazetteerCardList } from '@/components/IMRS_GazetteerCardList'
+import type { GazetteerEntry } from '@/types/gazetteer'
 
 const SHEET_SNAP_POINTS: Array<number | string> = ['180px', 0.5, 1]
 export const SHEET_PEEK = SHEET_SNAP_POINTS[0]

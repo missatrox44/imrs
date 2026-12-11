@@ -1,10 +1,10 @@
 import { useEffect } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { AsyncRateLimiter } from '@tanstack/react-pacer'
-import type { Species } from '@/types/species'
 import { GC_TIME, STALE_TIME } from '@/data/constants'
 import { fetchObservations, taxonQueryName } from '@/lib/inat'
 import { getPhotoUrl } from '@/lib/getPhotoUrl'
+import type { Species } from '@/types/species'
 
 // Shared ceiling across every grid card. iNaturalist's guideline is ~60
 // requests/min total; 30/min for hover photos leaves headroom for the

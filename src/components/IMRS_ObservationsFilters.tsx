@@ -1,8 +1,6 @@
 // Static filter row for the observations feed. Sits on the
 // section's paper background; the feed owns the state and passes it down.
-import type { Ref } from 'react'
 
-import type { TaxonGroup } from '@/types/taxon'
 import {
   Select,
   SelectContent,
@@ -12,6 +10,8 @@ import {
 } from '@/components/ui/select'
 import { getCategoryIcon } from '@/lib/getCategoryIcon'
 import { FIRST_OBSERVATION_YEAR } from '@/data/constants'
+import type { TaxonGroup } from '@/types/taxon'
+import type { Ref } from 'react'
 
 // Filterable groups shown in the dropdown (fungi, fish, and other
 // invertebrates are intentionally omitted for now).

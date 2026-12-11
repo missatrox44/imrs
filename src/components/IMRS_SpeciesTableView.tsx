@@ -5,11 +5,11 @@ import { memo, useRef } from 'react'
 import { Link } from '@tanstack/react-router'
 import { ChevronRight } from 'lucide-react'
 import { useWindowVirtualizer } from '@tanstack/react-virtual'
-import type { Species } from '@/types/species'
 import { getCategoryIcon } from '@/lib/getCategoryIcon'
 import { speciesPath } from '@/lib/speciesSlug'
 import { capitalize } from '@/components/speciesFilter'
 import { IMRS_ScientificName } from '@/components/IMRS_ScientificName'
+import type { Species } from '@/types/species'
 
 const ROW_HEIGHT = 57
 

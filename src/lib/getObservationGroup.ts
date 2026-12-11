@@ -1,5 +1,5 @@
-import type { TaxonGroup } from '@/types/taxon'
 import { GROUP_TO_TAXON_ID } from '@/types/taxon'
+import type { TaxonGroup } from '@/types/taxon'
 
 // Most specific first: Arachnida and Insecta both sit under Invertebrata, so
 // the subkingdom must be checked last or it would swallow every arthropod.
