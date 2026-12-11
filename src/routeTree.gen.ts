@@ -13,9 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as GazetteerRouteImport } from './routes/gazetteer'
 import { Route as ObservationsRouteImport } from './routes/observations'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as WeatherRouteImport } from './routes/weather'
 import { Route as ApiSpeciesRouteImport } from './routes/api/species'
-import { Route as ApiWeatherRouteImport } from './routes/api/weather'
 import { Route as SpeciesIndexRouteImport } from './routes/species.index'
 import { Route as SpeciesSpeciesIdRouteImport } from './routes/species.$speciesId'
 
@@ -39,19 +37,9 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WeatherRoute = WeatherRouteImport.update({
-  id: '/weather',
-  path: '/weather',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ApiSpeciesRoute = ApiSpeciesRouteImport.update({
   id: '/api/species',
   path: '/api/species',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiWeatherRoute = ApiWeatherRouteImport.update({
-  id: '/api/weather',
-  path: '/api/weather',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SpeciesIndexRoute = SpeciesIndexRouteImport.update({
@@ -70,9 +58,7 @@ export interface FileRoutesByFullPath {
   '/gazetteer': typeof GazetteerRoute
   '/observations': typeof ObservationsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/weather': typeof WeatherRoute
   '/api/species': typeof ApiSpeciesRoute
-  '/api/weather': typeof ApiWeatherRoute
   '/species/$speciesId': typeof SpeciesSpeciesIdRoute
   '/species/': typeof SpeciesIndexRoute
 }
@@ -81,9 +67,7 @@ export interface FileRoutesByTo {
   '/gazetteer': typeof GazetteerRoute
   '/observations': typeof ObservationsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/weather': typeof WeatherRoute
   '/api/species': typeof ApiSpeciesRoute
-  '/api/weather': typeof ApiWeatherRoute
   '/species/$speciesId': typeof SpeciesSpeciesIdRoute
   '/species': typeof SpeciesIndexRoute
 }
@@ -93,9 +77,7 @@ export interface FileRoutesById {
   '/gazetteer': typeof GazetteerRoute
   '/observations': typeof ObservationsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/weather': typeof WeatherRoute
   '/api/species': typeof ApiSpeciesRoute
-  '/api/weather': typeof ApiWeatherRoute
   '/species/$speciesId': typeof SpeciesSpeciesIdRoute
   '/species/': typeof SpeciesIndexRoute
 }
@@ -106,9 +88,7 @@ export interface FileRouteTypes {
     | '/gazetteer'
     | '/observations'
     | '/sitemap.xml'
-    | '/weather'
     | '/api/species'
-    | '/api/weather'
     | '/species/$speciesId'
     | '/species/'
   fileRoutesByTo: FileRoutesByTo
@@ -117,9 +97,7 @@ export interface FileRouteTypes {
     | '/gazetteer'
     | '/observations'
     | '/sitemap.xml'
-    | '/weather'
     | '/api/species'
-    | '/api/weather'
     | '/species/$speciesId'
     | '/species'
   id:
@@ -128,9 +106,7 @@ export interface FileRouteTypes {
     | '/gazetteer'
     | '/observations'
     | '/sitemap.xml'
-    | '/weather'
     | '/api/species'
-    | '/api/weather'
     | '/species/$speciesId'
     | '/species/'
   fileRoutesById: FileRoutesById
@@ -140,9 +116,7 @@ export interface RootRouteChildren {
   GazetteerRoute: typeof GazetteerRoute
   ObservationsRoute: typeof ObservationsRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
-  WeatherRoute: typeof WeatherRoute
   ApiSpeciesRoute: typeof ApiSpeciesRoute
-  ApiWeatherRoute: typeof ApiWeatherRoute
   SpeciesSpeciesIdRoute: typeof SpeciesSpeciesIdRoute
   SpeciesIndexRoute: typeof SpeciesIndexRoute
 }
@@ -177,25 +151,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/weather': {
-      id: '/weather'
-      path: '/weather'
-      fullPath: '/weather'
-      preLoaderRoute: typeof WeatherRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/api/species': {
       id: '/api/species'
       path: '/api/species'
       fullPath: '/api/species'
       preLoaderRoute: typeof ApiSpeciesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/weather': {
-      id: '/api/weather'
-      path: '/api/weather'
-      fullPath: '/api/weather'
-      preLoaderRoute: typeof ApiWeatherRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/species/': {
@@ -220,9 +180,7 @@ const rootRouteChildren: RootRouteChildren = {
   GazetteerRoute: GazetteerRoute,
   ObservationsRoute: ObservationsRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
-  WeatherRoute: WeatherRoute,
   ApiSpeciesRoute: ApiSpeciesRoute,
-  ApiWeatherRoute: ApiWeatherRoute,
   SpeciesSpeciesIdRoute: SpeciesSpeciesIdRoute,
   SpeciesIndexRoute: SpeciesIndexRoute,
 }

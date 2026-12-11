@@ -28,15 +28,15 @@ This project uses **pnpm** (pinned via the `packageManager` field in `package.js
 
 ### Database
 
-- **Runtime (both dev and production)**: reads from Turso (cloud SQLite) via `@libsql/client`. Client singleton in `src/server/turso.ts` (`getTurso()`), accessed through `src/server/speciesService.ts` and `src/server/weatherService.ts`. There is no local `better-sqlite3` runtime path — point `TURSO_DATABASE_URL` at a `file:` URL for local data.
-- **Data pipeline**: `imrs-species.db` / `imrs-weather.db` are build artifacts produced locally by the seed scripts (`scripts/seed-*.ts` use `better-sqlite3`) and pushed to Turso — they are not read by the app directly.
+- **Runtime (both dev and production)**: reads from Turso (cloud SQLite) via `@libsql/client`. Client singleton in `src/server/turso.ts` (`getTurso()`), accessed through `src/server/speciesService.ts`. There is no local `better-sqlite3` runtime path: point `TURSO_DATABASE_URL` at a `file:` URL for local data.
+- **Data pipeline**: `imrs-species.db` is a build artifact produced locally by the seed scripts (`scripts/seed-*.ts` use `better-sqlite3`) and pushed to Turso. The app does not read it directly.
 - Single table `specimens` with full taxonomic hierarchy (kingdom through species).
 - `src/server/speciesMapper.ts` maps raw DB rows to the `Species` TypeScript type.
 
 ### CLI tools
 
 - `turso` — Turso CLI for the cloud SQLite DB: `turso db shell`, `db list`, token/URL management. Reach for it for ad-hoc queries against the live DB instead of writing one-off `@libsql/client` scripts.
-- `sqlite3` — inspect the local `imrs-species.db` / `imrs-weather.db` build artifacts directly (schema, row counts, sanity checks before pushing to Turso).
+- `sqlite3` — inspect the local `imrs-species.db` build artifact directly (schema, row counts, sanity checks before pushing to Turso).
 
 ### External API
 
@@ -60,8 +60,6 @@ Prettier enforced: no semicolons, single quotes, trailing commas.
 ## Environment Variables
 
 Env vars live in `.env.local` (the dev server loads it automatically). Both local and production require `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` — `getTurso()` throws if either is missing. For local data, set `TURSO_DATABASE_URL=file:imrs-species.db` with any non-empty `TURSO_AUTH_TOKEN` (required but ignored for `file:` URLs).
-
-The weather-data request form (`WeatherDataRequestDialog`) posts to Formspree using `VITE_FORMSPREE_FORM_ID` (the `VITE_` prefix exposes it to the client). Set it to your Formspree form ID; without it the form shows an error instead of submitting.
 
 ## Accessibility
 

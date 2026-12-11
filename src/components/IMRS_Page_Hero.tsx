@@ -1,4 +1,4 @@
-// Hero shared by Observations, Species Index, Gazetteer and Weather.
+// Hero shared by Observations, Species Index and Gazetteer.
 // Tucks under IMRS_Header (negative top margin); geometry is in cqw against the 1440-wide frame, clamp() below @3xl.
 import type { ReactNode } from 'react'
 
