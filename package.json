@@ -3,6 +3,9 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "vite dev --port 3001",
     "start": "node .output/server/index.mjs",

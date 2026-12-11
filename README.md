@@ -41,7 +41,7 @@ Speed Insights.
 
 ### Prerequisites
 
-- Node.js (v24, see `.nvmrc`)
+- Node.js (v26, see `.nvmrc`)
 - pnpm (the repo pins a version via the `packageManager` field)
 - SQLite3 (for local database management)
 
